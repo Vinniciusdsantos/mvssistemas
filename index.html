@@ -1,102 +1,47 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <title>MVS Sistemas - Manutenção, Sites e Design em São Gonçalo e Região</title>
-    <meta name="description" content="Manutenção de celulares, computadores, criação de sites e sistemas para empresas, identidade visual, como logo, banners, copos personalizados, adesivos.">
-    <meta name="keywords" content="manutenção, celular, site, sistemas, identidade visual, copos personalizados, São Gonçalo, MVS Sistemas">
-    <meta property="og:title" content="MVS Sistemas">
-    <meta property="og:description" content="Serviços completos em tecnologia, manutenção e identidade visual">
-    <meta property="og:image" content="https://seunome.github.io/mvssistemas/assets/portfolio1.jpg">
-    <meta property="og:url" content="https://seunome.github.io/mvssistemas">
-    <meta name="robots" content="index, follow">
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MVS Sistemas - Moderno</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css" />
 </head>
 <body>
     <header>
-        <div class="container">
-            <h1>MVS Sistemas</h1>
-            <p>Soluções modernas em tecnologia, manutenção e design visual</p>
-        </div>
+        <h1>MVS Sistemas</h1>
+        <p>Soluções modernas em tecnologia, manutenção e design visual</p>
     </header>
 
     <nav>
-        <div class="nav-container">
-            <a href="#sobre">Quem Somos</a>
-            <a href="#servicos">Serviços</a>
-            <a href="#portfolio">Portfólio</a>
-            <a href="#orcamento">Orçamento</a>
-            <a href="#contato">Contato</a>
-        </div>
+        <a href="#sobre">Quem Somos</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#portfolio">Portfólio</a>
+        <a href="#orcamento">Orçamento</a>
+        <a href="#contato">Contato</a>
     </nav>
 
-    <main>
-        <section id="sobre" data-aos="fade-up">
-            <div class="container">
-                <h2>Quem Somos</h2>
-                <p>Marcus Vinnicius Ferreira dos Santos, Técnico em Informática com ampla experiência em manutenção, desenvolvimento de sistemas e suporte. Atuamos com seriedade e compromisso na região de São Gonçalo, Itaboraí e Rio.</p>
-            </div>
-        </section>
-
-        <section id="servicos" data-aos="fade-up">
-            <div class="container">
-                <h2>Serviços</h2>
-                <div class="cards">
-                    <div class="card">Manutenção de Celulares</div>
-                    <div class="card">Manutenção de Computadores</div>
-                    <div class="card">Criação de Sites</div>
-                    <div class="card">Aplicativos e Sistemas</div>
-                    <div class="card">Design Visual e Arte</div>
-                </div>
-            </div>
-        </section>
-
-        <section id="portfolio" data-aos="fade-up">
-            <div class="container">
-                <h2>Portfólio</h2>
-                <div class="carousel">
-                    <img src="assets/portfolio1.jpg" alt="Projeto 1">
-                    <img src="assets/portfolio2.jpg" alt="Projeto 2">
-                    <img src="assets/portfolio3.jpg" alt="Projeto 3">
-                </div>
-            </div>
-        </section>
-
-        <section id="orcamento" data-aos="fade-up">
-            <div class="container">
-                <h2>Simulador de Orçamento</h2>
-                <select id="servico" onchange="calcularOrcamento()">
-                    <option value="0">Selecione um serviço</option>
-                    <option value="500">Criação de Site - R$500</option>
-                    <option value="120">Manutenção de Celular - R$120</option>
-                    <option value="150">Manutenção de PC - R$150</option>
-                    <option value="300">Design Visual - R$300</option>
-                </select>
-                <p id="resultadoOrcamento">Valor estimado: R$ 0,00</p>
-                <a id="botaoWhatsApp" href="#" target="_blank" class="btn">Solicitar orçamento via WhatsApp</a>
-            </div>
-        </section>
-
-        <section id="contato" data-aos="fade-up">
-            <div class="container">
-                <h2>Contato</h2>
-                <form action="https://formsubmit.co/mvs.vinnicius@gmail.com" method="POST">
-                    <input type="hidden" name="_captcha" value="false">
-                    <input type="text" name="name" placeholder="Seu nome" required>
-                    <input type="email" name="email" placeholder="Seu email" required>
-                    <input type="tel" name="phone" placeholder="Seu telefone" required>
-                    <textarea name="message" placeholder="Sua mensagem" required></textarea>
-                    <button type="submit" class="btn">Enviar Mensagem</button>
-                </form>
-            </div>
-        </section>
+    <main class="container" id="sobre" data-aos="fade-up">
+        <h2>Quem Somos</h2>
+        <p>Especialistas em manutenção, sistemas e design em São Gonçalo e região.</p>
     </main>
 
-    <footer>
-        <div class="container">
-            <p>&copy; 2025 MVS Sistemas. Todos os direitos reservados.</p>
+    <section class="container" id="servicos" data-aos="fade-up">
+        <h2>Serviços</h2>
+        <div class="cards">
+            <div class="card">Manutenção de Celulares</div>
+            <div class="card">Manutenção de Computadores</div>
+            <div class="card">Criação de Sites</div>
+            <div class="card">Sistemas para Empresas</div>
+            <div class="card">Identidade Visual</div>
         </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 MVS Sistemas. Todos os direitos reservados.</p>
     </footer>
+
+    <a href="https://wa.me/5521997478279" id="whatsapp-float" target="_blank">💬</a>
 
     <script src="scripts.js"></script>
     <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
