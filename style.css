@@ -1,36 +1,80 @@
 
+* {
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
 body {
     margin: 0;
-    font-family: Arial, sans-serif;
+    font-family: 'Poppins', sans-serif;
     background-color: #0A192F;
     color: #FFFFFF;
 }
 
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
 header {
-    background-color: #007BFF;
-    padding: 2rem;
+    background: linear-gradient(135deg, #007BFF, #0A192F);
+    padding: 3rem 0;
     text-align: center;
+}
+
+header h1 {
+    font-size: 3rem;
+    margin-bottom: 0.5rem;
+}
+
+header p {
+    font-size: 1.2rem;
+    color: #FFA500;
 }
 
 nav {
     background-color: #006400;
-    padding: 1rem;
     text-align: center;
+    padding: 1rem 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
 }
 
 nav a {
-    color: #FFFFFF;
-    margin: 0 1rem;
+    color: white;
+    margin: 0 1.5rem;
     text-decoration: none;
-    font-weight: bold;
+    font-weight: 500;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: #FFA500;
 }
 
 section {
-    padding: 2rem;
+    padding: 4rem 0;
 }
 
 section h2 {
     color: #FFA500;
+    font-size: 2rem;
+    margin-bottom: 1rem;
+}
+
+section ul {
+    list-style: none;
+    padding: 0;
+}
+
+section ul li {
+    background-color: #112240;
+    margin-bottom: 1rem;
+    padding: 1rem;
+    border-left: 5px solid #FFA500;
+    border-radius: 5px;
 }
 
 footer {
@@ -38,12 +82,14 @@ footer {
     text-align: center;
     padding: 1rem;
     margin-top: 2rem;
+    font-size: 0.9rem;
 }
-
 a {
     color: #FFA500;
+    text-decoration: none;
+    transition: color 0.3s ease;
 }
 
 a:hover {
-    color: #FFFFFF;
+    color: white;
 }
